@@ -6,3 +6,4 @@ Welcome to the ROS_Learning wiki!
 
 **中文测试**
 
+[Test](https://github.com/xxty847/ROS_Learning/wiki/Test)
